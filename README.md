@@ -9,7 +9,7 @@ Caesars, BetRivers, BetOnline, theScore, Fanatics and Hard Rock, with Pinnacle, 
 Moneyline, puck line and total, plus Pinnacle's team totals: **the opening and the closing price, each with the time
 it was recorded**.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/gkqmny?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=hero)** — 8,301 games, August 2020 to 31 October 2026 · also on [Whop](https://whop.com/oliviersportsdata/nhl-opening-closing-odds-9-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=whop_hero)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/nhl-opening-closing-odds-9-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=whop_hero)** — 8,301 games, August 2020 to 31 October 2026 · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/gkqmny?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=hero)
 
 This sample is cut from the full file: the same 288 columns, the rows copied byte for byte, at about 0.2% scale.
 
@@ -162,11 +162,11 @@ printed PASS or FAIL, all but what the file cannot show (the counts of prices le
 | Files | 1 CSV + README | 1 CSV + README |
 
 Once a year, after the Stanley Cup Final, the file adds the completed season. The games after 31 October 2026 come with
-the [NHL US books monthly updates](https://sportsdataolivier.gumroad.com/l/yqlcwk?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=monthly): each month's games, same 288 columns, ready to append.
+the [NHL US books monthly updates](https://whop.com/oliviersportsdata/nhl-opening-closing-odds-us-books-monthly-updates/?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=whop_monthly) (also on [Gumroad](https://sportsdataolivier.gumroad.com/l/yqlcwk?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=monthly)): each month's games, same 288 columns, ready to append.
 
-The box score behind each game is sold separately: [NHL Matchup & Stats](https://sportsdataolivier.gumroad.com/l/vavcu?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=matchup) (also on [Whop](https://whop.com/oliviersportsdata/nhl-matchup-stats-2006-2026/?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=matchup_whop)): game sheets, team, skater and goalie box scores, scratches, goals, penalties and shootouts since 2006-07, on the same Game_ID. Its 20-game sample is in `matchup_stats_sample/`.
+The box score behind each game is sold separately: [NHL Matchup & Stats](https://whop.com/oliviersportsdata/nhl-matchup-stats-2006-2026/?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=matchup_whop) (also on [Gumroad](https://sportsdataolivier.gumroad.com/l/vavcu?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=matchup)): game sheets, team, skater and goalie box scores, scratches, goals, penalties and shootouts since 2006-07, on the same Game_ID. Its 20-game sample is in `matchup_stats_sample/`.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/gkqmny?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=footer)** · also on [Whop](https://whop.com/oliviersportsdata/nhl-opening-closing-odds-9-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=whop_footer)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/nhl-opening-closing-odds-9-us-books-pinnacle-2020-2026/?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=whop_footer)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/gkqmny?utm_source=github&utm_medium=readme&utm_campaign=nhl_us&utm_content=footer)
 
 ---
 
